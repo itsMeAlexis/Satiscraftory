@@ -1,0 +1,5 @@
+[
+  {"version":1},
+  {"ingredient":{"id":"antiqueatlas:empty_antique_atlas"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"cluttered:antique_map"},"type":"item_stack","bookmarkType":"INGREDIENT"}
+]

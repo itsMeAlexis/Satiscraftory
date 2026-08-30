@@ -1,7 +1,7 @@
 [level_plate_settings]
 	#Determines when entity levels are rendered: ALWAYS, NEVER, or LOOKING_AT (only when the player is looking directly at/near the entity).
 	#Allowed Values: ALWAYS, NEVER, LOOKING_AT
-	render_behavior = "LOOKING_AT"
+	render_behavior = "NEVER"
 	maximum_render_distance = 64.0
 	#Show Apotheosis world tier in entity level display (if Apotheosis is installed)
 	#This will scan entity attributes for Apotheosis tier modifiers
@@ -176,7 +176,7 @@
 	level_info_text_size = 1.4
 	#Anchor point for level info positioning
 	#Allowed Values: TOP_LEFT, TOP_CENTER, TOP_RIGHT, CENTER_LEFT, CENTER, CENTER_RIGHT, BOTTOM_LEFT, BOTTOM_CENTER, BOTTOM_RIGHT
-	level_info_anchor = "BOTTOM_CENTER"
+	level_info_anchor = "TOP_RIGHT"
 	#X offset from anchor point for level info position
 	level_info_x_offset = 0
 	#Y offset from anchor point for level info position

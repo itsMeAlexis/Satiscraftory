@@ -22,7 +22,7 @@
 [damage_text]
 	# floating text that shows the amount of damage done to an entity
 	# Enables damage text
-	damage_text_enable = true
+	damage_text_enable = false
 
 [health_bars]
 	# a text health bar for entities
@@ -34,4 +34,4 @@
 [blood_overlay]
 	# an overlay of red outlining your screen when you take damage
 	# Enables blood overlay
-	blood_overlay_enable = false
+	blood_overlay_enable = true

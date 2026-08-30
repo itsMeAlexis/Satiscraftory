@@ -147,7 +147,7 @@
 	#-------------------------------------------
 	#Default: false
 	#-------------------------------------------
-	"Boolean: autoVillageMarkers" = false
+	"Boolean: autoVillageMarkers" = true
 	#
 	############################################
 	#Player will need to craft atlas item to use atlas.
@@ -176,7 +176,7 @@
 	#-------------------------------------------
 	#Default: false
 	#-------------------------------------------
-	"Boolean: minimap" = false
+	"Boolean: minimap" = true
 	#
 	############################################
 	#Whether to add local marker for the spot where the player died.

@@ -21,7 +21,8 @@
 		"soundEvent": "minecraft:block.note_block.chime"
 	},
 	"mentionKeywords": [
-		"@Olecci"
+		"@Olecci",
+		"@MiniKaeru"
 	],
 	"ignoreSystemChats": false,
 	"enableChatSoundCooldown": false,
