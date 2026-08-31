@@ -16,7 +16,7 @@ fullscreen:false
 gamma:0.5
 graphicsMode:1
 guiScale:0
-maxFps:120
+maxFps:260
 mipmapLevels:4
 narrator:0
 particles:0
@@ -130,6 +130,7 @@ key_iris.keybind.wireframe:key.keyboard.unknown
 key_key.paraglider.paragliderSettings:key.keyboard.p:CONTROL
 key_key.luckysarmory.helmet_toggle:key.keyboard.h
 key_supplementaries.keybind.quiver:key.keyboard.v
+key_key.corpse.death_history:key.keyboard.u
 key_accessories.key.open_accessories_screen:key.keyboard.h
 key_key.the_bumblezone.beehemoth_up:key.keyboard.space
 key_key.the_bumblezone.beehemoth_down:key.keyboard.caps.lock
@@ -157,6 +158,7 @@ key_key.shouldersurfing.enter_third_person_front:key.keyboard.unknown
 key_key.shouldersurfing.enter_third_person_back:key.keyboard.unknown
 key_key.shouldersurfing.enter_shoulder_surfing:key.keyboard.unknown
 key_fdlib.key.end_cutscene:key.keyboard.j
+key_cos.key.opencosarmorinventory:key.keyboard.unknown
 key_key.weaponmaster_ydm.opengui:key.keyboard.v
 key_key.luckysshowcase.your_key:key.keyboard.b
 key_key.trashslot.toggle:key.keyboard.t
@@ -323,9 +325,9 @@ key_simulated.keyinfo.scroll_down:key.keyboard.unknown
 key_key.relics.active_abilities_list:key.keyboard.left.alt
 key_key.relics.research_relic:key.keyboard.left.shift
 key_key.cinematiczoom.zoom:key.keyboard.c
-key_key.twilightforest.swap_hotbar:key.keyboard.v
-key_key.twilightforest.red_thread_vision:key.keyboard.unknown
 key_key.twilightforest.zoom:key.keyboard.z
+key_key.twilightforest.red_thread_vision:key.keyboard.unknown
+key_key.twilightforest.swap_hotbar:key.keyboard.v
 key_key.twilightforest.item_display_map_cycle:key.keyboard.c
 key_key.deeperdarker.boost:key.keyboard.b
 key_key.deeperdarker.transmit:key.keyboard.v
@@ -346,9 +348,9 @@ key_key.adorablehamsterpets.genetics_visualization.mutation_rate_down:key.keyboa
 key_key.adorablehamsterpets.toggle_performance_mode:key.keyboard.unknown
 key_key.simplytooltips.cycle_tab:key.keyboard.g
 key_key.simplytooltips.capture_gif:key.keyboard.h
-key_key.structurecredits.show_again_key:key.keyboard.unknown
 key_key.structurecredits.deactivate_key:key.keyboard.unknown
 key_key.structurecredits.dont_show_key:key.keyboard.unknown
+key_key.structurecredits.show_again_key:key.keyboard.unknown
 key_key.cinematic_respawn.skip_cinematic:key.keyboard.space
 key_key.pingwheel.ping_location:key.mouse.5
 key_key.pingwheel.open_settings:key.keyboard.unknown
@@ -370,9 +372,8 @@ key_key.jade.show_recipes:key.keyboard.keypad.3
 key_key.jade.show_uses:key.keyboard.keypad.4
 key_key.jade.narrate:key.keyboard.keypad.5
 key_key.jade.show_details:key.keyboard.left.shift
-key_key.sable_player_ragdoll.ragdoll:key.keyboard.h
-key_legendarytooltips.key.scrollTooltips:key.keyboard.left.shift
 key_equipmentcompare.key.showTooltips:key.keyboard.left.shift
+key_legendarytooltips.key.scrollTooltips:key.keyboard.left.shift
 key_key.create_sa.flying:key.keyboard.space
 key_key.create_sa.increase_reach:key.keyboard.up
 key_key.create_sa.decrease_reach:key.keyboard.down
