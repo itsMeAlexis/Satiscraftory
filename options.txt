@@ -6,7 +6,7 @@ entityDistanceScaling:1.0
 entityShadows:true
 forceUnicodeFont:false
 japaneseGlyphVariants:false
-fov:0.625
+fov:0.25
 fovEffectScale:1.0
 darknessEffectScale:1.0
 glintSpeed:0.5
@@ -51,7 +51,7 @@ narratorHotkey:true
 resourcePacks:["mod/punchy:resourcepacks/punchy","vanilla","fabric","generated/fragmentum_layer","mod_resources","tinyskeletons:dynamically_copied_skeleton_textures","moonlight:merged_pack","file/FreshAnimations_v1.10.4.zip","file/FA+Player-v1.1.zip","file/FA+Objects-v2.1.2.zip","file/FA+Spiders-v2.2.zip","file/FA+All_Extensions-v1.8.1.zip","file/Refined Buckets 2.4.1.zip","file/Fancy Crops v1.3.zip","file/Better+Lanterns+v1.2(mc-1.21).zip","file/Enchantment Glows v1.11.zip","file/EnderEyes_26.2_v3.1.zip","file/§eTorches§8-§eReimagined§0_§8[v1.8]§0.zip","file/waystones_1.21.1.zip","file/[Compressed] Alternative Rain Sounds 1.21-1.21.1.zip","file/A Good Place Sample Pack.zip","file/Faithless-ArmorWeapons.zip","file/§6Immersive§8_§6Interfaces§8.zip"]
 incompatibleResourcePacks:[]
 lastServer:
-lang:en_us
+lang:es_mx
 chatVisibility:0
 chatOpacity:1.0
 chatLineSpacing:0.0
@@ -75,7 +75,7 @@ tutorialStep:none
 mouseWheelSensitivity:1.0
 rawMouseInput:true
 glDebugVerbosity:1
-skipMultiplayerWarning:false
+skipMultiplayerWarning:true
 hideMatchedNames:true
 joinedFirstServer:false
 hideBundleTutorial:false
@@ -323,10 +323,10 @@ key_simulated.keyinfo.scroll_down:key.keyboard.unknown
 key_key.relics.active_abilities_list:key.keyboard.left.alt
 key_key.relics.research_relic:key.keyboard.left.shift
 key_key.cinematiczoom.zoom:key.keyboard.c
-key_key.twilightforest.red_thread_vision:key.keyboard.unknown
-key_key.twilightforest.item_display_map_cycle:key.keyboard.c
-key_key.twilightforest.zoom:key.keyboard.z
 key_key.twilightforest.swap_hotbar:key.keyboard.v
+key_key.twilightforest.red_thread_vision:key.keyboard.unknown
+key_key.twilightforest.zoom:key.keyboard.z
+key_key.twilightforest.item_display_map_cycle:key.keyboard.c
 key_key.deeperdarker.boost:key.keyboard.b
 key_key.deeperdarker.transmit:key.keyboard.v
 key_key.golemoverhaul.netherite_golem_summon:key.keyboard.r
@@ -346,8 +346,8 @@ key_key.adorablehamsterpets.genetics_visualization.mutation_rate_down:key.keyboa
 key_key.adorablehamsterpets.toggle_performance_mode:key.keyboard.unknown
 key_key.simplytooltips.cycle_tab:key.keyboard.g
 key_key.simplytooltips.capture_gif:key.keyboard.h
-key_key.structurecredits.deactivate_key:key.keyboard.unknown
 key_key.structurecredits.show_again_key:key.keyboard.unknown
+key_key.structurecredits.deactivate_key:key.keyboard.unknown
 key_key.structurecredits.dont_show_key:key.keyboard.unknown
 key_key.cinematic_respawn.skip_cinematic:key.keyboard.space
 key_key.pingwheel.ping_location:key.mouse.5
@@ -371,8 +371,8 @@ key_key.jade.show_uses:key.keyboard.keypad.4
 key_key.jade.narrate:key.keyboard.keypad.5
 key_key.jade.show_details:key.keyboard.left.shift
 key_key.sable_player_ragdoll.ragdoll:key.keyboard.h
-key_equipmentcompare.key.showTooltips:key.keyboard.left.shift
 key_legendarytooltips.key.scrollTooltips:key.keyboard.left.shift
+key_equipmentcompare.key.showTooltips:key.keyboard.left.shift
 key_key.create_sa.flying:key.keyboard.space
 key_key.create_sa.increase_reach:key.keyboard.up
 key_key.create_sa.decrease_reach:key.keyboard.down
@@ -383,8 +383,8 @@ key_key.inventoryhud.togglearm:key.keyboard.unknown
 key_key.inventoryhud.toggleall:key.keyboard.unknown
 key_key.presencefootsteps.settings:key.keyboard.f10
 key_key.entityculling.toggle:key.keyboard.unknown
-key_key.punchy.triggerable.punchy_sword_inspect_rework:key.keyboard.g
 key_key.punchy.triggerable.punchy_sword_inspect_old:key.keyboard.j
+key_key.punchy.triggerable.punchy_sword_inspect_rework:key.keyboard.g
 soundCategory_master:0.7077333548342172
 soundCategory_music:0.25967091981885776
 soundCategory_record:1.0
